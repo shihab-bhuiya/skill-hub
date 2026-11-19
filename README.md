@@ -4,7 +4,7 @@ SkillHub is a modern full-stack Course Marketplace where students can discover, 
 
 ---
 
-## 🌐 Live Demo
+## 🌐 Live Demo 
 
 ### Frontend
 https://skill-hub-ruddy.vercel.app
